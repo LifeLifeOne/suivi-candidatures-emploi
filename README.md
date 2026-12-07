@@ -36,7 +36,7 @@ L'application a été développée et testée sous **Linux et WSL**. Avec les co
 ### Premier lancement
 
 ```bash
-git clone <url-de-ce-depot> suivi-candidatures
+git clone https://github.com/LifeLifeOne/suivi-candidatures-emploi.git suivi-candidatures
 cd suivi-candidatures
 corepack enable
 pnpm install
